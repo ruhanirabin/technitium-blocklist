@@ -1,0 +1,33 @@
+{
+ "generated_at": "2026-12-26T10:08:58Z",
+ "content_sha256": "47ece1921d8c7f5317b672add4d8703ef11b3de330b66ba04a41e700fd9aa787",
+ "totals": {
+  "sources_configured": 37,
+  "sources_used": 1,
+  "domains_parsed": 277214,
+  "unique": 277214,
+  "exact_duplicates": 0,
+  "allowlist_removed": 0,
+  "safety_dropped": 0,
+  "compact": 277214,
+  "compact_saved": 0,
+  "adblock": 277214
+ },
+ "sources": [
+  {
+   "name": "hagezi-pro-plus",
+   "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/wildcard/pro.plus-onlydomains.txt",
+   "category": "ads",
+   "bytes": 5480366,
+   "domains_parsed": 277214,
+   "new_unique": 277214,
+   "duplicates": 0,
+   "safety_dropped": 0,
+   "exceptions": 0,
+   "invalid": {},
+   "skipped": {},
+   "seconds": 2.9
+  }
+ ],
+ "dropped_dangerous": []
+}
